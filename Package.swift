@@ -13,8 +13,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.5.1"),
-        .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git", exact: "8.0.4"),
+        .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git", exact: "8.1.5"),
     ],
     targets: [
         .target(
@@ -23,19 +22,18 @@ let package = Package(
                 .target(name: "REVUPMediaMaxAdapterMobVista"),
                 .target(name: "AppLovinMediationMintegralAdapter"),
                 .product(name: "MintegralAdSDK", package: "MintegralAdSDK-Swift-Package"),
-                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
             ],
             path: "Sources"
         ),
         .binaryTarget(
             name: "REVUPMediaMaxAdapterMobVista",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.0.0/REVUPMediaMaxAdapterMobVista.zip",
-            checksum: "b3a8880a9fc6dabe8743c11ec0bbab1a7aee61f4ba5e85e7ab379ef77d2a6445"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaMaxAdapterMobVista.zip",
+            checksum: "afce585cbfbc85b15c20c85e8c3bdf9a6b868933ce199cf7c8c9b23d4574afdf"
         ),
         .binaryTarget(
             name: "AppLovinMediationMintegralAdapter",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.0.0/AppLovinMediationMintegralAdapter.xcframework.zip",
-            checksum: "ded2eb8b4478ee3016fceae7254bb7fc043f203d563f6e215cf8feaf803a37d3"
-        ),
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/mintegral-adapter/AppLovinMediationMintegralAdapter-8.1.5.0.0.zip",
+            checksum: "4b959deef680d4162ccd0653ed669fa7a6e0c7f5a27e52f6fd57be6bc3c757d7"
+        )
     ]
 )
